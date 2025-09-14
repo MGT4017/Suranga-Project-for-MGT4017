@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EliteSport — Premium Sports Gear</title>
+  <meta name="description" content="EliteSport: premium sports products, apparel and accessories. Shop featured gear, learn about us, read FAQs, and contact our team." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🏅</text></svg>">
+  <style>
+    :root{
+      --bg:#0b1020;
+      --panel:#0e1428;
+      --panel-2:#0a1224;
+      --text:#e7ecf3;
+      --muted:#9fb0cc;
+      --brand:#34d399;  /* green */
+      --accent:#60a5fa; /* blue */
+      --danger:#f43f5e;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:linear-gradient(180deg,var(--bg),#070b18);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;scroll-behavior:smooth}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header,section,footer{padding:64px 20px}
+    .wrap{max-width:var(--maxw);margin:0 auto}
+
+    /* NAV */
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.2px}
+    .logo{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:radial-gradient(120% 120% at 20% 20%,#1f6feb,transparent),radial-gradient(140% 140% at 80% 80%,#10b98144,transparent);border:1px solid #1f2a44}
+    .logo svg{width:20px;height:20px}
+    .links{display:flex;flex-wrap:wrap;gap:16px}
+    .chip{font-size:14px;padding:8px 12px;border:1px solid #1f2a44;border-radius:999px;background:rgba(255,255,255,.02)}
+
+    /* HERO */
+    .hero{padding:96px 20px 56px;background:radial-gradient(1200px 600px at 85% -20%,rgba(59,130,246,.25),transparent 60%),radial-gradient(1000px 450px at 15% -10%,rgba(16,185,129,.20),transparent 60%)}
+    .hero h1{font-size:clamp(30px,6vw,58px);line-height:1.05;margin:12px 0}
+    .hero p{font-size:clamp(16px,2.5vw,20px);color:var(--muted);max-width:800px}
+    .cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--brand);color:#051611;font-weight:800}
+    .btn.secondary{background:transparent;border:1px solid #263246;color:var(--text)}
+
+    /* SECTION BASICS */
+    h2{font-size:clamp(22px,3.5vw,34px);margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .panel{background:linear-gradient(180deg,var(--panel),var(--panel-2));border-top:1px solid #1e293b;border-bottom:1px solid #1e293b}
+
+    /* PRODUCTS GRID */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+    .card{background:linear-gradient(180deg,#0b1226,#0a1224);border:1px solid #1f2a44;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+    .card .img{aspect-ratio:4/3;background:linear-gradient(120deg,#0f1a36,#0b142b);display:grid;place-items:center}
+    .card .img svg{width:64px;height:64px;opacity:.7}
+    .card .body{padding:16px;display:flex;flex-direction:column;gap:6px}
+    .price{font-weight:900}
+    .buy{margin-top:8px}
+
+    /* FAQ */
+    details{background:linear-gradient(180deg,#0b1226,#0a1224);border:1px solid #1f2a44;border-radius:14px;padding:14px}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:700}
+
+    /* CONTACT */
+    .contact form{display:grid;gap:12px;max-width:560px}
+    input,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #25314a;background:#0b1222;color:var(--text)}
+
+    /* FOOTER */
+    footer{color:var(--muted);text-align:center}
+    .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:left}
+    .tiny{font-size:13px}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h2v10H7V7zm8 0h2v10h-2V7zM3 10h2v4H3v-4zm16 0h2v4h-2v-4z"/></svg>
+        </span>
+        EliteSport
+      </div>
+      <nav class="links tiny">
+        <a class="chip" href="#about">About</a>
+        <a class="chip" href="#products">Products</a>
+        <a class="chip" href="#faq">FAQ</a>
+        <a class="chip" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>Premium Sports Gear for Peak Performance</h1>
+      <p>From running to strength training, we curate high‑quality equipment and apparel. Free UK delivery over £60. Easy 30‑day returns.</p>
+      <div class="cta">
+        <a class="btn" href="#products">Shop Featured Products</a>
+        <a class="btn secondary" href="#about">Learn About Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <h2>About EliteSport</h2>
+      <p class="muted">We’re a London‑based team obsessed with helping athletes and weekend warriors find gear that actually makes a difference. We test every product we stock across durability, performance, and comfort—so you can focus on your goals.</p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="panel">
+    <div class="wrap">
+      <h2>Featured Products</h2>
+      <p class="muted">Replace the placeholders with your real products, images, and prices.</p>
+      <div class="grid">
+        <!-- Product 1 -->
+        <article class="card">
+          <div class="img" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 18h16v2H4v-2zM7 4h10l1 9H6l1-9zm2 2-1 7h8l-1-7H9z"/></svg>
+          </div>
+          <div class="body">
+            <h3>CarbonRun Pro Shoes</h3>
+            <p class="muted">Lightweight neutral runners for daily miles.</p>
+            <div class="price">£129.00</div>
+            <div class="buy"><a class="btn" href="#contact">Enquire / Order</a></div>
+          </div>
+        </article>
+        <!-- Product 2 -->
+        <article class="card">
+          <div class="img" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h10v2H7V5zm-1 4h12l2 10H4L6 9zm3 2-1 6h8l-1-6H9z"/></svg>
+          </div>
+          <div class="body">
+            <h3>FlexLift Adjustable Dumbbells</h3>
+            <p class="muted">2–24 kg quick‑dial weights, compact and durable.</p>
+            <div class="price">£249.00</div>
+            <div class="buy"><a class="btn" href="#contact">Enquire / Order</a></div>
+          </div>
+        </article>
+        <!-- Product 3 -->
+        <article class="card">
+          <div class="img" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 8h16v2H4V8zm2 4h12v2H6v-2zm-2 4h16v2H4v-2z"/></svg>
+          </div>
+          <div class="body">
+            <h3>ThermoFit Compression Top</h3>
+            <p class="muted">Breathable, quick‑dry fabric for training days.</p>
+            <div class="price">£39.00</div>
+            <div class="buy"><a class="btn" href="#contact">Enquire / Order</a></div>
+          </div>
+        </article>
+        <!-- Product 4 -->
+        <article class="card">
+          <div class="img" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 7l10 5 10-5-10-5zm0 7L2 4v13l10 5 10-5V4l-10 5z"/></svg>
+          </div>
+          <div class="body">
+            <h3>HydraMax Smart Bottle</h3>
+            <p class="muted">Keeps water cold 24h with sip tracker.</p>
+            <div class="price">£29.00</div>
+            <div class="buy"><a class="btn" href="#contact">Enquire / Order</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="tiny muted">Tip: Replace icons with real images (e.g., `/assets/shoes.jpg`) and link each **Order** button to your checkout or email.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>What are your delivery times and costs?</summary>
+        <p class="muted">UK Standard (2–4 working days) £3.99 — Free over £60. UK Next‑Day £6.99 if ordered before 2pm. International rates calculated at checkout.</p>
+      </details>
+      <details>
+        <summary>What is your returns policy?</summary>
+        <p class="muted">30‑day returns on unused items in original packaging. Faulty items covered by manufacturer warranty—contact us with your order number.</p>
+      </details>
+      <details>
+        <summary>How do I choose the right size?</summary>
+        <p class="muted">See each product’s size guide. For shoes, measure heel‑to‑toe and compare to our chart. Still unsure? Message us via the contact form.</p>
+      </details>
+      <details>
+        <summary>Do you offer discounts for teams or clubs?</summary>
+        <p class="muted">Yes—email <a href="mailto:sales@elitesport.example">sales@elitesport.example</a> with quantities and we’ll quote you.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="panel contact">
+    <div class="wrap">
+      <h2>Contact Us</h2>
+      <p class="muted">Questions or bulk orders? Send us a message and we’ll reply within 1 business day.</p>
+      <form action="mailto:sales@elitesport.example" method="post" enctype="text/plain">
+        <label for="name">Name</label>
+        <input id="name" name="name" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="msg">Message</label>
+        <textarea id="msg" name="message" rows="5" placeholder="What can we help you with?" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+      <p class="tiny muted">Prefer email? <a href="mailto:sales@elitesport.example">sales@elitesport.example</a> • Call: <a href="tel:+442012345678">+44 20 1234 5678</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER / BUSINESS INFO -->
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <div class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h2v10H7V7zm8 0h2v10h-2V7zM3 10h2v4H3v-4zm16 0h2v4h-2v-4z"/></svg></span>EliteSport</div>
+        <p class="tiny">Premium sports equipment and apparel.</p>
+      </div>
+      <div>
+        <strong>Business Info</strong>
+        <p class="tiny">EliteSport Ltd<br>71 Example Street, London, SW1A 1AA<br>Company No: 12345678 • VAT: GB123 4567 89</p>
+      </div>
+      <div>
+        <strong>Support</strong>
+        <p class="tiny"><a href="#faq">FAQ</a><br><a href="#contact">Contact</a><br><a href="#">Shipping & Returns</a><br><a href="#">Privacy Policy</a><br><a href="#">Terms of Service</a></p>
+      </div>
+      <div>
+        <strong>Follow</strong>
+        <p class="tiny"><a href="#">Instagram</a> • <a href="#">Facebook</a> • <a href="#">X</a></p>
+      </div>
+    </div>
+    <div class="wrap tiny" style="margin-top:18px;text-align:center;border-top:1px solid #1e293b;padding-top:16px">© <span id="year"></span> EliteSport Ltd — All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Structured data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "EliteSport",
+    "url": "https://YOUR-USERNAME.github.io/YOUR-REPO",
+    "telephone": "+44 20 1234 5678",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "71 Example Street",
+      "addressLocality": "London",
+      "postalCode": "SW1A 1AA",
+      "addressCountry": "GB"
+    }
+  }
+  </script>
+</body>
+</html>
